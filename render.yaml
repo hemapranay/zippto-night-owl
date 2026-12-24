@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: zippto-night-owl
+    runtime: docker
+    plan: starter
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /_stcore/health
