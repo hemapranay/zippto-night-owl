@@ -49,10 +49,4 @@ The analysis uses DuckDB and pandas. The experiment script prints user-level eff
 - Customer assignment is the experiment unit. Orders, refunds, and costs are analyzed after timestamp normalization, city mapping, and order deduplication.
 - Net revenue follows the supplied cost sheet: 22% of (GMV minus discount) plus delivery fee. Contribution margin then subtracts rider, packaging, and night-store costs.
 
-## Keep the dashboard online
 
-Streamlit Community Cloud sleeps apps after 12 hours without traffic. A health check does not change that host limit. To keep this app running when nobody is viewing it, use the included [Dockerfile](Dockerfile) and [Render Blueprint](render.yaml). The Blueprint selects Render's `starter` paid plan in Singapore and checks Streamlit's built-in `/_stcore/health` endpoint. Render's smallest paid web service is currently listed at $7/month; paid services do not spin down for inactivity.
-
-In the Render dashboard, choose **New → Blueprint**, connect this GitHub repository, and create the service from `render.yaml`. Review the paid plan before confirming. Render will build the Docker image and provide a public `onrender.com` URL.
-
-The existing Streamlit Community Cloud deployment can remain available as a free demo, but it may sleep after inactivity.
