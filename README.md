@@ -6,6 +6,7 @@ Analysis of whether 00:00–04:00 IST grocery orders are economically sustainabl
 
 - [`report/answer_table.md`](report/answer_table.md): answers to all 12 business questions with SQL.
 - [`report/final_report.md`](report/final_report.md): data quality, unit economics, experiment readout, AI judgment, and conclusion.
+- [`report/final_report.pdf`](report/final_report.pdf): shareable PDF of the full report with the CFO memo included.
 - [`report/cfo_memo.md`](report/cfo_memo.md): one-page decision memo.
 - [`report/cleaning_log.csv`](report/cleaning_log.csv): cleaning counts and validation checks.
 - [`report/unit_economics.csv`](report/unit_economics.csv): contribution margin by city and hour band.
