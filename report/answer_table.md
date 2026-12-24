@@ -40,8 +40,8 @@ SELECT ROUND(100*AVG(is_night::INT),2) AS pct FROM orders_clean WHERE since_laun
 
 ```
  is_night    aov
-    False 575.30
      True 475.08
+    False 575.30
 ```
 
 ```sql
@@ -52,8 +52,8 @@ SELECT is_night, ROUND(AVG(gmv),2) AS aov FROM orders_clean WHERE since_launch G
 
 ```
  is_night  on_time  missing
-     True    80.31        0
     False    66.58        0
+     True    80.31        0
 ```
 
 ```sql
@@ -64,8 +64,8 @@ SELECT is_night, ROUND(100*AVG((delivered_minutes<=promised_minutes)::INT),2) AS
 
 ```
  is_night  margin
-    False   97.17
      True  -21.52
+    False   97.17
 ```
 
 ```sql
@@ -98,8 +98,8 @@ SELECT ROUND(100*AVG((n>=2)::INT),2) AS pct, COUNT(*) AS customers FROM (SELECT 
 
 ```
  is_night  pct
-     True 2.72
     False 1.81
+     True 2.72
 ```
 
 ```sql

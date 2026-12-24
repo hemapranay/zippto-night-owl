@@ -1,12 +1,9 @@
-step,rows
-raw rows,340249
-after exact duplicates,339116
-after all duplicates,336547
-test rows removed,900
-refund rows moved,10005
-cancelled removed,8661
-clean delivered orders,316981
-raw rows with a city variant,102359
-CHECK unmapped city,0
-CHECK duplicates that disagree,0
-CHECK refunds with no delivered order,0
+issue,before_rows,rows_affected,after_rows,fix
+"Raw input",340249,0,340249,"Starting row count"
+"Exact duplicate rows",340249,1133,339116,"Keep distinct raw rows"
+"Repeated order IDs",339116,2569,336547,"Keep one deterministic row per order ID; no checked business-field conflicts"
+"City spelling/case variants",340249,102359,340249,"Map aliases and case variants to four canonical cities; zero unmapped after fix"
+"UTC timestamps (Z suffix)",340249,102224,340249,"Convert UTC to IST (+05:30); remaining timestamps interpreted as IST"
+"Test orders",336547,900,335647,"Exclude test orders"
+"Refund rows",335647,10005,325642,"Aggregate negative GMV as positive refund_amount on matching delivered order"
+"Cancelled orders",325642,8661,316981,"Exclude cancelled orders; retain delivered, non-test orders"
