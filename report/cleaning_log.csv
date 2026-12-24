@@ -1,0 +1,12 @@
+step,rows
+raw rows,340249
+after exact duplicates,339116
+after all duplicates,336547
+test rows removed,900
+refund rows moved,10005
+cancelled removed,8661
+clean delivered orders,316981
+raw rows with a city variant,102359
+CHECK unmapped city,0
+CHECK duplicates that disagree,0
+CHECK refunds with no delivered order,0
